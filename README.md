@@ -74,3 +74,6 @@ Separate Flutter app for entry boys at the park gate. See `FLUTTER_SCANNER.md`.
 2. Connect repo on vercel.com
 3. Framework: **Create React App**, Root directory: **frontend**
 4. Add env vars in Vercel dashboard
+
+---
+**Author & Keywords:** Arun Kumar (`aruninf`) · `arunandroid` · `androidarun` · `arun android` · `arundidauli` · `android arun` · `arun kumar`
